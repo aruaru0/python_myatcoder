@@ -32,7 +32,6 @@ for i in range(n):
         dq.append([i, need])
         cur = a[i]
 
-    print(cur, dq)
 
 print(ans)
 
